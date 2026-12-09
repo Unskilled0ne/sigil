@@ -1,3 +1,5 @@
+> **Moved.** This project now lives in [`hardening-labs/sigil`](https://github.com/Unskilled0ne/hardening-labs/tree/main/sigil) with its full history. This repository is archived.
+
 # sigil
 
 **A secure software supply-chain gate that proves it catches what it claims to.**
